@@ -1,0 +1,80 @@
+﻿  Bank Project.cpp
+D:\C++\OOP\Bank Project\Bank Project\clsString.h(40,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20Project.cpp')
+  
+D:\C++\OOP\Bank Project\Bank Project\clsString.h(45,33): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20Project.cpp')
+  
+D:\C++\OOP\Bank Project\Bank Project\clsString.h(57,34): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20Project.cpp')
+  
+D:\C++\OOP\Bank Project\Bank Project\clsString.h(194,33): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20Project.cpp')
+  
+D:\C++\OOP\Bank Project\Bank Project\clsString.h(325,34): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20Project.cpp')
+  
+D:\C++\OOP\Bank Project\Bank Project\clsString.h(373,26): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20Project.cpp')
+  
+D:\C++\OOP\Bank Project\Bank Project\clsUtil.h(64,5): warning C4102: 'defualt': unreferenced label
+  (compiling source file 'Bank%20Project.cpp')
+  
+D:\C++\OOP\Bank Project\Bank Project\clsUser.h(186,12): warning C4240: nonstandard extension used: access to 'clsUser::stLoginRegisterRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'Bank%20Project.cpp')
+      D:\C++\OOP\Bank Project\Bank Project\clsUser.h(23,12):
+      see declaration of 'clsUser::stLoginRegisterRecord'
+  
+D:\C++\OOP\Bank Project\Bank Project\clsInputValidate.h(113,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20Project.cpp')
+  
+D:\C++\OOP\Bank Project\Bank Project\clsInputValidate.h(117,26): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20Project.cpp')
+  
+D:\C++\OOP\Bank Project\Bank Project\clsBankClient.h(190,12): warning C4240: nonstandard extension used: access to 'clsBankClient::stTrnsferLogRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'Bank%20Project.cpp')
+      D:\C++\OOP\Bank Project\Bank Project\clsBankClient.h(13,12):
+      see declaration of 'clsBankClient::stTrnsferLogRecord'
+  
+D:\C++\OOP\Bank Project\Bank Project\clsBankClient.h(28,65): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20Project.cpp')
+  
+D:\C++\OOP\Bank Project\Bank Project\clsBankClient.h(181,39): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20Project.cpp')
+  
+D:\C++\OOP\Bank Project\Bank Project\clsBankClient.h(182,48): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20Project.cpp')
+  
+D:\C++\OOP\Bank Project\Bank Project\clsBankClient.h(183,49): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20Project.cpp')
+  
+D:\C++\OOP\Bank Project\Bank Project\clsBankClient.h(413,28): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20Project.cpp')
+  
+D:\C++\OOP\Bank Project\Bank Project\clsBankClient.h(425,32): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20Project.cpp')
+  
+D:\C++\OOP\Bank Project\Bank Project\clsAddNewClientScreen.h(30,66): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20Project.cpp')
+  
+D:\C++\OOP\Bank Project\Bank Project\clsUpdateClientScreen.h(47,66): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20Project.cpp')
+  
+D:\C++\OOP\Bank Project\Bank Project\clsTotalBalancesScreen.h(57,82): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'Bank%20Project.cpp')
+  
+D:\C++\OOP\Bank Project\Bank Project\clsTransferScreen.h(38,45): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20Project.cpp')
+  
+D:\C++\OOP\Bank Project\Bank Project\clsTransferScreen.h(42,44): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20Project.cpp')
+  
+D:\C++\OOP\Bank Project\Bank Project\clsUpdateRateScreen.h(41,18): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20Project.cpp')
+  
+D:\C++\OOP\Bank Project\Bank Project\clsCurrencyCalculatorScreen.h(17,51): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20Project.cpp')
+  
+D:\C++\OOP\Bank Project\Bank Project\clsBankClient.h(358,1): warning C4715: 'clsBankClient::Save': not all control paths return a value
+D:\C++\OOP\Bank Project\Bank Project\clsBankClient.h(429,1): warning C4715: 'clsBankClient::Withdraw': not all control paths return a value
+  Bank Project.vcxproj -> D:\C++\OOP\Bank Project\x64\Debug\Bank Project.exe
